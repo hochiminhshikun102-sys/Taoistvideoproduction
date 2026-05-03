@@ -1,0 +1,32 @@
+{
+  "name": "eastern-mystic-life",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 3000 --webpack",
+    "dev:turbo": "next dev --hostname 127.0.0.1 --port 3000 --turbo",
+    "build": "next build --webpack",
+    "deploy": "vercel --prod",
+    "start": "next start",
+    "lint": "next lint",
+    "shopify:list": "node scripts/shopify-list-products.mjs",
+    "shopify:seed-homepage": "node scripts/shopify-sync-homepage-products.mjs",
+    "shopify:sync-homepage": "node scripts/shopify-sync-homepage-products.mjs",
+    "shopify:pull-homepage": "node scripts/shopify-pull-homepage-products.mjs",
+    "shop:placeholders": "node scripts/generate-shop-placeholders.mjs"
+  },
+  "dependencies": {
+    "next": "latest",
+    "qrcode": "^1.5.4",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "sharp": "^0.34.5",
+    "typescript": "latest"
+  }
+}

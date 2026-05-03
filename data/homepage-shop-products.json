@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Amethyst Zen Garden Tabletop Decor with Crystal Pendants",
+    "price": "$45",
+    "priceAmount": "45.00",
+    "tag": "Zen garden",
+    "hook": "Tabletop centerpiece with crystal pendants",
+    "image": "https://cdn.shopify.com/s/files/1/0679/1325/2930/files/5005b692bd5496785dbfe4f7d9623b.jpg?v=1777812554",
+    "handle": "amethyst-zen-garden-tabletop-decor-with-crystal-pendants",
+    "vendor": "REVERENT",
+    "productType": "Home Decor",
+    "shopifyTags": "REVERENT, zen garden, amethyst decor, crystal home decor, meditation gift, tabletop centerpiece, homepage"
+  },
+  {
+    "name": "Gold Taoist Talisman Jewelry Set | Rings, Cuff Bracelet & Necklace",
+    "price": "$69",
+    "priceAmount": "69.00",
+    "tag": "Full jewelry set",
+    "hook": "Bagua rings, cuff, and talisman necklace",
+    "image": "https://cdn.shopify.com/s/files/1/0679/1325/2930/files/83b534555573736f1103d0d8310ee6.jpg?v=1777812554",
+    "handle": "gold-taoist-talisman-jewelry-set-rings-cuff-bracelet-necklace",
+    "vendor": "REVERENT",
+    "productType": "Jewelry Sets",
+    "shopifyTags": "REVERENT, gold talisman, bagua rings, taoist jewelry, full jewelry set, eastern western, homepage"
+  },
+  {
+    "name": "Handcrafted Wooden Gourd Keychain in Luxury Gift Box",
+    "price": "$35",
+    "priceAmount": "35.00",
+    "tag": "Lucky charm",
+    "hook": "Hand-finished gourd in a gift-ready box",
+    "image": "https://cdn.shopify.com/s/files/1/0679/1325/2930/files/IMG_4945.png?v=1777812556",
+    "handle": "handcrafted-wooden-gourd-keychain-in-luxury-gift-box",
+    "vendor": "REVERENT",
+    "productType": "Accessories",
+    "shopifyTags": "REVERENT, wooden gourd, keychain, feng shui, chinese lucky charm, gift box, homepage"
+  },
+  {
+    "name": "Gold Yin-Yang Star Necklace & Statue of Liberty Ring Set",
+    "price": "$49",
+    "priceAmount": "49.00",
+    "tag": "East × West",
+    "hook": "Statement fusion set for everyday wear",
+    "image": "https://cdn.shopify.com/s/files/1/0679/1325/2930/files/532bd8bc9621a425e4827ed3482ae3.jpg?v=1777812554",
+    "handle": "gold-yin-yang-star-necklace-statue-of-liberty-ring-set",
+    "vendor": "REVERENT",
+    "productType": "Jewelry Sets",
+    "shopifyTags": "REVERENT, yin-yang necklace, liberty ring, gold jewelry, statement jewelry, eastern western fusion, homepage"
+  }
+]

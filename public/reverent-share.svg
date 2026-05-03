@@ -1,0 +1,12 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1200" rx="260" fill="#2A1717"/>
+  <circle cx="600" cy="600" r="408" fill="#3A1F1F" stroke="#B89B5E" stroke-width="18"/>
+  <circle cx="600" cy="600" r="270" fill="#1F1D1D" stroke="#E8D8B8" stroke-width="12"/>
+  <path d="M600 330C704 330 790 415 790 520C790 624 704 710 600 710C496 710 410 624 410 520C410 415 496 330 600 330Z" fill="#E8D8B8"/>
+  <path d="M600 710C496 710 410 795 410 900H790C790 795 704 710 600 710Z" fill="#B89B5E"/>
+  <circle cx="600" cy="520" r="72" fill="#2A1717"/>
+  <circle cx="600" cy="830" r="72" fill="#2A1717"/>
+  <path d="M356 604H844" stroke="#E8D8B8" stroke-width="28" stroke-linecap="round"/>
+  <path d="M600 356V844" stroke="#B89B5E" stroke-width="18" stroke-linecap="round" opacity="0.82"/>
+  <text x="600" y="1012" text-anchor="middle" fill="#E8D8B8" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" letter-spacing="6">REVERENT</text>
+</svg>

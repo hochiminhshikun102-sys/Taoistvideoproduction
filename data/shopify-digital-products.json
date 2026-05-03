@@ -1,0 +1,31 @@
+[
+  {
+    "name": "Fate Report Service",
+    "price": "$9.90",
+    "priceAmount": "9.90",
+    "compareAtPrice": null,
+    "tag": "Digital unlock",
+    "hook": "Marriage, career, study, wealth & timing — one full PDF-style reading",
+    "image": "/shop-digital-birth-report.png",
+    "handle": "fate-report-service",
+    "sku": "RV-FATE-REPORT",
+    "requiresShipping": false,
+    "vendor": "REVERENT",
+    "productType": "Digital Service",
+    "shopifyTags": "REVERENT, digital, birth-chart, fate-report, pdf, unlock, not-a-physical-product",
+    "seoTitle": "Birth Fate Full Report — Digital Unlock $9.99 | REVERENT",
+    "seoDescription": "Unlock the complete birth-date fortune report: marriage, family, career, academics, wealth, health, and annual timing. Delivered as a shareable digital pack.",
+    "headline": "Everything after the free preview — in one purchase",
+    "story": "This is a digital entitlement: after checkout, you receive instructions to open the full report in the REVERENT app (or via email when production is wired). No shipping — the value is the full narrative, timing cues, and export/share tools.",
+    "highlights": [
+      "Full sections beyond the 3-line preview: love, household, career ladder, exams, cash flow, vitality, and year rhythm",
+      "Designed to pair with your birth date & time you already entered on the homepage",
+      "Includes access to share cards and “Save as PDF” from the report screen after unlock"
+    ],
+    "materials": "Digital product — no physical materials. Account email or order ID may be used to verify access.",
+    "dimensions": "N/A — digital delivery",
+    "packaging": "Order confirmation + fulfillment message (configure in Shopify Admin → Notifications)",
+    "care": "Save your order confirmation. Contact support from that email if access does not appear within 24 hours.",
+    "shipping": "No shipping. Taxes may apply at checkout per your region."
+  }
+]
